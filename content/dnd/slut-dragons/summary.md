@@ -1,31 +1,32 @@
 ---
-updated: "2026-11-15"
-through: "2026-11-15"
+updated: "2026-12-06"
+through: "2026-12-06"
 ---
 
 # Slut Dragons: the story so far
 
 ## Where things stand
-Phandalin is in ruins. The Townmaster's Hall burned to rubble, the dragon iced and ate parts of the town, and the survivors fled to **Adabra's tower at Umbrage Hill**. Those refugees now know Strider as one of the people who burned the town. Gorrin called the party to **Axeholm**, a dwarven fortress about two hours south of Umbrage Hill. When they arrived, he didn't answer his rock phone, but there was a hole he had bashed through the portcullis. Then **Cryovain** swooped in. Aracheus cast **Sleep** on him, and the session ended with **the dragon asleep outside the gate for about eight more rounds**. The party is inside the fortress, heading down a tunnel past a ruined east hall that reeks of death.
+Phandalin is in ruins, and its survivors sheltered at **Adabra's tower at Umbrage Hill**, where they know Strider as one of the people who burned the town. The party followed Gorrin's call to **Axeholm**, a dwarven fortress about two hours south. On 12/6 they went past the sleeping Cryovain, explored a death-smelling hall, and found **Gorrin feral and confused** in a tunnel. Strider hugged him, and he followed them into a fight with **ghouls** (undead dwarves) where he swung between helping and attacking on Jeff's coin flip. Razageth drew three cards from the deck, picked the **Knight**, and Gorrin's skin returned to normal. **Cryovain woke up** mid-fight. Tanner and Penny are still alone in the throne room, apart from the party. The party is out of spell slots and wants a long rest next session.
 
 ## The party
-- **Razageth** (Mike): dragonborn sorcerer (lightning), level 4. He has Spell Sniper, Suggestion, Command, Witch Bolt, Chromatic Orb, Shield, Mage Hand and Alter Self. His shard boosts his damage and Arcana but hits him back with psychic damage. Cryovain has his time-travel wrist guard. He holds the Potion of Greater Healing (the party knows) and is now **attuned to the 13-card deck**: he draws three, Jeff names the faces, and he picks one blind, for a result that could be great or terrible. Disguised as **Annatar**, he paid Adabra 100 gp and has about 25 gp left. **2 evil points.**
-- **Tanner** (Cam): gnome barbarian 2 / bard 2, level 4, max HP 39. He killed Harbin and rescued **Penny**, who is with him. He has 125 gp and a Potion of Healing. Cam missed 11/15 entirely, so Tanner and Penny were off-table and will rejoin wherever the party is. **2 evil points.**
-- **Aracheus** (Thomas): acid dragonborn druid, level 4, with his pet spider Varasst. He has Shadow Touched, Spike Growth, Flame Blade, Wrathful Smite, Misty Step, Sleep and Wild Shape (cat, giant badger). He can craft potions with his herbalism kit and is brewing a **Potion of Cold Resistance** (five days of work). He has about 115 gp. **2 evil points.**
-- **Strider** (Brendan): tiefling ranger, level 4, with Skulker, Hail of Thorns, Goodberry and Thaumaturgy, plus his dog **Matt Boland**. His true name is Mike Boland, and his signet ring smites when he says it. He just noticed his **Cloak of Billowing**. He carries all the party's rock phones, has a Potion of Healing and about 115 gp, and earned a third evil point for stabbing a refugee (the point stands even though Adabra revived him). **3 evil points.**
+- **Razageth** (Mike): dragonborn sorcerer (lightning), level 4. He has Spell Sniper, Command, Suggestion, Witch Bolt, Chromatic Orb, Shield, Sorcerous Burst, Alter Self and a lightning breath weapon. His shard boosts damage but has a drawback. Cryovain has his time-travel wrist guard. He holds the Potion of Greater Healing (the party knows). He is attuned to the **13-card deck**: he draws three, Jeff names the faces, and he picks one. He used the **Knight** on 12/6, and a drawn card does not return to the deck. Has one spell slot left. About 25 gp. **2 evil points.**
+- **Tanner** (Cam): gnome barbarian 2 / bard 2, level 4. He killed Harbin and rescued **Penny**, who launched fire at a ghoul on 12/6. He has 125 gp and a Potion of Healing. He killed a ghoul in the throne room and is still apart from the party; Dwarvish runes on the throne are unread. **2 evil points.**
+- **Aracheus** (Thomas): acid dragonborn druid, level 4, with his pet spider **Varasst**, whose bite heals (17 HP on 12/6). He cast Find Familiar (a rat, now dead) and has Frostbite, Shillelagh, Sleep and Wild Shape (cat, giant badger). He is brewing a **Potion of Cold Resistance** (five days of work). About 115 gp. **2 evil points.**
+- **Strider** (Brendan): tiefling ranger, level 4, with his dog **Matt Boland** and a Cloak of Billowing. His true name is Mike Boland, and his signet ring smites when he says it. He carries the party's rock phones and has about 115 gp and a Potion of Healing. He dropped twice on 12/6 (Jeff accepted a natural 20 death save as 1 HP) and was healed for 17. **3 evil points.**
 - Each evil point is −1 on persuasion-type Charisma rolls. Killing or harming innocents adds points, and saving innocents removes them.
-- Each PC will choose an armory weapon next session and has one ration.
+- Each PC will choose a Phandalin armory weapon and has one ration. A dagger from Linene's armory turned up in the Axeholm rubble.
 
 ## Key people
-- **Cryovain**: young white dragon who hates dragonborn and wants their gold. Razageth's Command sent him off, but he came back at Axeholm and is now asleep at the gate. His lair holds Razageth's wrist guard and the party's old gold.
-- **Gorrin**: the stone goliath the party hired with the Sun God for one dragon quest at 100 gp each. He summoned the party to Axeholm ("might be a little haunted"), came there with a group of people, and broke in. Now he won't pick up, and Strider has threatened him by voicemail.
+- **Cryovain**: young white dragon who hates dragonborn and wants their gold. Razageth's Command sent him off, Aracheus's Sleep stopped him at the Axeholm gate, and he **woke on 12/6**.
+- **Gorrin**: the goliath the party hired with the Sun God. He called them to Axeholm, then went silent. Found feral and muttering that the place is haunted. Restored on 12/6 and now himself again.
 - **The Sun God**: glowing spear fighter, hired alongside Gorrin. Not seen since 11/2.
-- **Adabra Gwynn**: herbalist at the Umbrage Hill tower, sheltering Phandalin's refugees. She's the only source of healing potions. She threw Strider out and revived the refugee he stabbed, but she sold Annatar the cold-resistance ingredients.
-- **Linene Graywind**: armory owner in Phandalin who told the party to take weapons and leave.
-- **Alderleaf** ("Dragon Bait"): halfling farmer who escaped the shed. Strider has his shirt and suspects Halia helped him.
-- **Halia Thornton**: Miners' Exchange boss. She vanished after the party paraded Harbin's head, and the bounty is probably not cleared.
-- **Mark Boland**: Strider's father, a three-armed assassin. Jeff: *"You were deceived."*
+- **Adabra Gwynn**: herbalist at the Umbrage Hill tower. She threw Strider out and revived the refugee he stabbed, but sold Annatar the cold-resistance ingredients.
+- **Linene Graywind**: Phandalin armory owner who told the party to take weapons and leave.
+- **Alderleaf** ("Dragon Bait"): halfling farmer who escaped his shed.
+- **Halia Thornton**: Miners' Exchange boss. Vanished after the party paraded Harbin's head, and the bounty is probably not cleared.
+- **Mark Boland**: Strider's father, a three-armed assassin.
 - **Harbin Wester**: Phandalin's townmaster, killed by Tanner on 11/2.
+- **Rutherin/Rutherford Boland** (spelling uncertain): Aracheus's rat familiar, eaten by a giant spider on 12/6.
 
 ## Sessions
 - **The Dwarf Temple (2026-08-30):** The party cleared orcs and ochre jellies and killed their dwarf guides. Prying out the green gem blew up a statue.
@@ -34,16 +35,16 @@ Phandalin is in ruins. The Townmaster's Hall burned to rubble, the dragon iced a
 - **Cryovain Takes His Toll (2026-10-04):** Cryovain ate their gold and took the wrist guard. Alderleaf was kidnapped. The party took Halia's deal.
 - **Strider's Father (2026-10-18):** The hidden guard was Mark Boland, and Strider spared him. Mark and the Sun God knocked out the party.
 - **Jailbreak and Fire (2026-10-25):** The party escaped Harbin's prison, killed Maveth and set the hall on fire. Everyone reached level 4.
-- **Baby in the Chimney (2026-11-02):** Tanner killed Harbin and rescued Penny. They looted 500 gp and the deck and hired Gorrin and the Sun God. Cryovain arrived for their gold.
-- **The Dragon Sleeps at Axeholm (2026-11-15):** Razageth Commanded Cryovain away. The party hid in the Exchange, where the deck was attuned and the vault proved magically sealed. They looted ruined Phandalin and failed with Adabra as Strider but succeeded as Annatar. At Axeholm, Aracheus put Cryovain to sleep.
+- **Baby in the Chimney (2026-11-02):** Tanner killed Harbin and rescued Penny. They looted 500 gp and the deck and hired Gorrin and the Sun God.
+- **The Dragon Sleeps at Axeholm (2026-11-15):** Razageth Commanded Cryovain away. The party hid in the Exchange and attuned the deck, looted ruined Phandalin, and got cold-resistance ingredients from Adabra as Annatar. At Axeholm, Aracheus put Cryovain to sleep.
+- **The Card That Brought Gorrin Back (2026-12-06):** Inside Axeholm, they found Gorrin feral, fought ghouls with his unreliable help, and Cryovain woke. Razageth's Knight card restored Gorrin.
 
 ## Open threads
-- Cryovain asleep at Axeholm's gate, about eight rounds left.
-- Where is Gorrin, and what is down the death-smelling tunnel?
-- Five days of brewing for the cold-resistance potion. More ingredients could be foraged.
-- The attuned 13-card deck, unused.
-- Alderleaf's escape. Adabra and the refugees know Strider.
-- The Miners' Exchange vault behind a magical barrier. The 15 green gems.
-- Halia gone and the bounty likely standing.
-- Cryovain's lair and the wrist guard. Mark Boland's real story.
-- The Sun God's whereabouts.
+- Cryovain is awake. Where is he?
+- Tanner and Penny are alone in the throne room, and the runes on the throne are unread.
+- What happened to Gorrin and what else is in Axeholm (giant spiders upstairs)? The party needs a long rest.
+- The 13-card deck: a drawn card is gone. Did the Moon and Sun stay in?
+- Five days of brewing for the cold-resistance potion.
+- Adabra and the refugees know Strider. Alderleaf's escape.
+- The Miners' Exchange vault behind a magical barrier.
+- Halia gone and the bounty likely standing. Cryovain's lair and the wrist guard. Mark Boland's real story. The Sun God's whereabouts.
