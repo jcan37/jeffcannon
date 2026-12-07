@@ -163,14 +163,14 @@ npcs:
       - Doran
     notes: Hired 2026-11-02 with the Sun God. Called the party to Axeholm 2026-11-15, then stopped answering his rock phone. Found feral and confused inside Axeholm 2026-12-06; his skin returned to normal after Razageth picked the Knight card
 
-  - name: Rutherin Boland
-    description: Aracheus's rat familiar (Find Familiar), named at the table 2026-12-06 and eaten by a giant spider the same session
+  - name: Rat
+    description: Aracheus's rat familiar (Find Familiar), summoned and eaten by a giant spider 2026-12-06
     aliases:
+      - Rutherin Boland
       - Rutherford Boland
       - Rutherford and Bolins
       - Rathrin
       - Rutherin
-    notes: Spelling unconfirmed; the name was suggested by Brendan and approved by Thomas
 
   - name: Maveth
     description: Stone veteran goliath guard at the Townmaster's Hall. Doubles in size, stone-skin reaction. Killed by Aracheus 2026-10-25
