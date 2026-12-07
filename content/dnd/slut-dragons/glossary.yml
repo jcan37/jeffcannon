@@ -10,6 +10,9 @@ pcs:
       - Razzagath
       - Raziel
       - Razz
+      - Raszageth
+      - Razget
+      - Razegh
     notes: Disguised with Alter Self as "Annatar" (sexy Sauron persona, bearer of gifts) on 2026-11-15
   
   - name: Tanner
@@ -31,6 +34,9 @@ pcs:
       - Arceus
       - Arakis
       - Erycias
+      - Arachius
+      - Arachias
+      - Rakis
     notes: Has pet spider Varasst
   
   - name: Strider
@@ -50,6 +56,7 @@ npcs:
     aliases:
       - Penelope
       - Baby Penelope
+    notes: Launched fire at a ghoul and killed it, 2026-12-06
   
   - name: Varasst
     description: Aracheus's pet spider
@@ -75,6 +82,10 @@ npcs:
       - Matt Mullins
       - Matt Bolden
       - Mad Baller
+      - Matt Bowen
+      - Matt Bolin
+      - Matt Balling
+      - Maple
     notes: Distinct from Strider's secret name Mike Boland
   
   - name: Halia Thornton
@@ -98,6 +109,8 @@ npcs:
   
   - name: Linene Graywind
     description: Armory owner in Phandalin who told the party to take weapons and leave after Cryovain's attack
+    aliases:
+      - Line Shield Coster
   
   - name: Harbin Wester
     description: Townmaster of Phandalin
@@ -119,6 +132,8 @@ npcs:
       - Cryo Vain
       - Kraven
       - Cryobane
+      - Crowvein
+      - Krawbane
   
   - name: Alderleaf
     description: Halfling farmer in Phandalin
@@ -142,7 +157,20 @@ npcs:
       - Goran
       - Goren
       - Gorin
-    notes: Hired 2026-11-02 with the Sun God. Called the party to Axeholm 2026-11-15, then stopped answering his rock phone
+      - Gorn
+      - Gorm
+      - Goron
+      - Doran
+    notes: Hired 2026-11-02 with the Sun God. Called the party to Axeholm 2026-11-15, then stopped answering his rock phone. Found feral and confused inside Axeholm 2026-12-06; his skin returned to normal after Razageth picked the Knight card
+
+  - name: Rutherin Boland
+    description: Aracheus's rat familiar (Find Familiar), named at the table 2026-12-06 and eaten by a giant spider the same session
+    aliases:
+      - Rutherford Boland
+      - Rutherford and Bolins
+      - Rathrin
+      - Rutherin
+    notes: Spelling unconfirmed; the name was suggested by Brendan and approved by Thomas
 
   - name: Maveth
     description: Stone veteran goliath guard at the Townmaster's Hall. Doubles in size, stone-skin reaction. Killed by Aracheus 2026-10-25
@@ -165,6 +193,7 @@ places:
       - Vandalin
       - Pandolyn
       - Fanlin
+      - Vandeleen
 
   - name: Townmaster's Hall
     description: Phandalin hall where Harbin lives since his house burned; has a cellar and a prison
