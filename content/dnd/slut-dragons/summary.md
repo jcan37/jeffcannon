@@ -9,12 +9,12 @@ through: "2026-12-06"
 Phandalin is in ruins, and its survivors sheltered at **Adabra's tower at Umbrage Hill**, where they know Strider as one of the people who burned the town. The party followed Gorrin's call to **Axeholm**, a dwarven fortress about two hours south. On 12/6 they went past the sleeping Cryovain, explored a death-smelling hall, and found **Gorrin feral and confused** in a tunnel. Strider hugged him, and he followed them into a fight with **ghouls** (undead dwarves) where he swung between helping and attacking on Jeff's coin flip. Razageth drew three cards from the deck, picked the **Knight**, and Gorrin's skin returned to normal. **Cryovain woke up** mid-fight. Tanner and Penny are still alone in the throne room, apart from the party. The party is out of spell slots and wants a long rest next session.
 
 ## The party
-- **Razageth** (Mike): dragonborn sorcerer (lightning), level 4. He has Spell Sniper, Command, Suggestion, Witch Bolt, Chromatic Orb, Shield, Sorcerous Burst, Alter Self and a lightning breath weapon. His shard boosts damage but has a drawback. Cryovain has his time-travel wrist guard. He holds the Potion of Greater Healing (the party knows). He is attuned to the **13-card deck**: he draws three, Jeff names the faces, and he picks one. He used the **Knight** on 12/6, and a drawn card does not return to the deck. Has one spell slot left. About 25 gp. **2 evil points.**
+- **Razageth** (Mike): dragonborn sorcerer (lightning), level 4. He has Spell Sniper, Command, Suggestion, Witch Bolt, Chromatic Orb, Shield, Sorcerous Burst, Alter Self and a lightning breath weapon. His shard boosts damage but has a drawback. Cryovain has his time-travel wrist guard. He holds the Potion of Greater Healing (the party knows) and the dagger from Linene's armory. He is attuned to the **13-card deck**: he draws three, Jeff names the faces, and he picks one. He used the **Knight** on 12/6; only the chosen card leaves the deck, so the Moon and Sun went back in. Has one spell slot left. About 25 gp. **2 evil points.**
 - **Tanner** (Cam): gnome barbarian 2 / bard 2, level 4. He killed Harbin and rescued **Penny**, who launched fire at a ghoul on 12/6. He has 125 gp and a Potion of Healing. He killed a ghoul in the throne room and is still apart from the party; Dwarvish runes on the throne are unread. **2 evil points.**
 - **Aracheus** (Thomas): acid dragonborn druid, level 4, with his pet spider **Varasst**, whose bite heals (17 HP on 12/6). He cast Find Familiar (a rat, now dead) and has Frostbite, Shillelagh, Sleep and Wild Shape (cat, giant badger). He is brewing a **Potion of Cold Resistance** (five days of work). About 115 gp. **2 evil points.**
-- **Strider** (Brendan): tiefling ranger, level 4, with his dog **Matt Boland** and a Cloak of Billowing. His true name is Mike Boland, and his signet ring smites when he says it. He carries the party's rock phones and has about 115 gp and a Potion of Healing. He dropped twice on 12/6 (Jeff accepted a natural 20 death save as 1 HP) and was healed for 17. **3 evil points.**
+- **Strider** (Brendan): tiefling ranger, level 4, with his dog **Matt Boland** and a Cloak of Billowing. His true name is Mike Boland, and his signet ring smites when he says it. He carries the party's rock phones and has about 115 gp and a Potion of Healing. He dropped twice on 12/6 (the 2024 death-save rule is the table rule: natural 20 = regain 1 HP and wake) and was healed for 17. **3 evil points.**
 - Each evil point is −1 on persuasion-type Charisma rolls. Killing or harming innocents adds points, and saving innocents removes them.
-- Each PC will choose a Phandalin armory weapon and has one ration. A dagger from Linene's armory turned up in the Axeholm rubble.
+- Each PC will choose a Phandalin armory weapon and has one ration.
 
 ## Key people
 - **Cryovain**: young white dragon who hates dragonborn and wants their gold. Razageth's Command sent him off, Aracheus's Sleep stopped him at the Axeholm gate, and he **woke on 12/6**.
@@ -26,7 +26,7 @@ Phandalin is in ruins, and its survivors sheltered at **Adabra's tower at Umbrag
 - **Halia Thornton**: Miners' Exchange boss. Vanished after the party paraded Harbin's head, and the bounty is probably not cleared.
 - **Mark Boland**: Strider's father, a three-armed assassin.
 - **Harbin Wester**: Phandalin's townmaster, killed by Tanner on 11/2.
-- **Rutherin/Rutherford Boland** (spelling uncertain): Aracheus's rat familiar, eaten by a giant spider on 12/6.
+- **Rat**: Aracheus's rat familiar, eaten by a giant spider on 12/6.
 
 ## Sessions
 - **The Dwarf Temple (2026-08-30):** The party cleared orcs and ochre jellies and killed their dwarf guides. Prying out the green gem blew up a statue.
@@ -43,7 +43,7 @@ Phandalin is in ruins, and its survivors sheltered at **Adabra's tower at Umbrag
 - Cryovain is awake. Where is he?
 - Tanner and Penny are alone in the throne room, and the runes on the throne are unread.
 - What happened to Gorrin and what else is in Axeholm (giant spiders upstairs)? The party needs a long rest.
-- The 13-card deck: a drawn card is gone. Did the Moon and Sun stay in?
+- The rest of the 13-card deck: only the chosen card leaves, so the Moon and Sun went back in.
 - Five days of brewing for the cold-resistance potion.
 - Adabra and the refugees know Strider. Alderleaf's escape.
 - The Miners' Exchange vault behind a magical barrier.
